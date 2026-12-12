@@ -1,0 +1,47 @@
+/* style.css — the "look": colours, spacing, fonts. */
+
+:root {
+  --critical: #c62828;
+  --high: #ef6c00;
+  --medium: #f9a825;
+  --low: #2e7d32;
+  --border: #e0e0e0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  margin: 0;
+  background: #f7f8fa;
+  color: #222;
+}
+
+header { background: #1f2a44; color: white; padding: 16px 24px; }
+header h1 { margin: 0; font-size: 1.5rem; }
+.note { margin: 4px 0 0; opacity: 0.75; font-size: 0.9rem; }
+
+main { max-width: 960px; margin: 0 auto; padding: 16px 24px; }
+h2 { font-size: 1.1rem; margin-top: 28px; }
+
+/* Summary tiles */
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+.tile { background: white; border: 1px solid var(--border); border-left: 6px solid #1f2a44; border-radius: 8px; padding: 12px 16px; }
+.tile span { display: block; font-size: 0.85rem; color: #666; }
+.tile strong { font-size: 1.8rem; }
+.tile.critical { border-left-color: var(--critical); }
+.tile.high     { border-left-color: var(--high); }
+.tile.medium   { border-left-color: var(--medium); }
+.tile.low      { border-left-color: var(--low); }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; background: white; margin-top: 8px; }
+th, td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border); }
+th { background: #eef1f6; font-size: 0.85rem; }
+
+/* Severity badges */
+.badge { padding: 2px 8px; border-radius: 10px; color: white; font-size: 0.8rem; }
+.badge.critical { background: var(--critical); }
+.badge.high     { background: var(--high); }
+.badge.medium   { background: var(--medium); color: #222; }
+.badge.low      { background: var(--low); }
+
+select { margin-left: 6px; padding: 4px; }
