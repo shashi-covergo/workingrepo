@@ -16,4 +16,5 @@ const incidents = [
   { id: "INC-109", title: "Logo blurry on mobile",            severity: "Low",      owner: "Team Gamma", daysOpen: 3 },
   { id: "INC-110", title: "Document upload fails over 5 MB",  severity: "Medium",   owner: "Team Alpha", daysOpen: 61 },
   { id: "INC-111", title: "Your incident title here", severity: "High", owner: "Team Beta", daysOpen: 20 },
+  { id: "INC-112", title: "Incident Test 112", severity: "High", owner: "Team Beta", daysOpen: 20 },
 ];
