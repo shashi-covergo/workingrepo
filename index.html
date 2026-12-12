@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!-- index.html — the "skeleton" of the page: what is on it, in what order. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Incident Aging Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Incident Aging Dashboard</h1>
+    <p class="note">Sample data only — a learning project.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Overview</h2>
+      <div id="tiles" class="tiles"></div>
+    </section>
+
+    <section>
+      <h2>Aging by severity</h2>
+      <table id="aging"></table>
+    </section>
+
+    <section>
+      <h2>Open incidents</h2>
+      <label>Severity:
+        <select id="filter">
+          <option>All</option>
+          <option>Critical</option>
+          <option>High</option>
+          <option>Medium</option>
+          <option>Low</option>
+        </select>
+      </label>
+      <table id="list"></table>
+    </section>
+  </main>
+
+  <!-- Load the data first, then the code that uses it -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
